@@ -1,0 +1,8 @@
+names:
+  - number_plate
+nc: 1
+train:
+  - D:\documents\Data Analysis With Python\Machine Learning\ML_Project\Projects Series\Vehicle number plate detection\data\vid-1
+  - D:\documents\Data Analysis With Python\Machine Learning\ML_Project\Projects Series\Vehicle number plate detection\data\vid-2
+  - D:\documents\Data Analysis With Python\Machine Learning\ML_Project\Projects Series\Vehicle number plate detection\data\vid-3
+val: D:\documents\Data Analysis With Python\Machine Learning\ML_Project\Projects Series\Vehicle number plate detection\data\vid-1
